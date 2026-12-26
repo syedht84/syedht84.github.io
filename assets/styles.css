@@ -24,3 +24,14 @@ html{scroll-padding-top:20px} .top{position:relative}
 main{min-height:66vh}.demo:focus-within{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:850px){.nav{padding:12px 18px 0;gap:4px}.navlinks{margin-top:0;gap:0 12px}.navlinks a{padding:6px 0}.home-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.home-links{grid-template-columns:1fr}.navlinks{font-size:12px}.course-row{flex-direction:column;align-items:flex-start}.section h2{font-size:21px}}
+
+.chooser{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 32px}
+.chooser a{padding:10px 16px;border:1px solid var(--accent);border-radius:6px;color:var(--accent);font-weight:650;text-decoration:none;background:white}
+.chooser a[aria-current=true],.chooser a:hover{background:var(--accent);color:white}
+.chooser,.coursepanel,.artifact,#capstones{scroll-margin-top:155px}
+.coursepanel>h2,#capstones>h2{font-size:1.8rem;margin:28px 0 10px}
+.coursepanel article h3{font-size:1.4rem;margin:8px 0 14px}
+.coursepanel h4,#capstones h4{font-size:1.1rem;color:var(--navy);line-height:1.4;margin:0 0 10px}
+#capstones>h3{font-size:1.3rem;margin:32px 0 16px}
+@media(max-width:760px){.chooser{display:grid;grid-template-columns:1fr 1fr}.chooser a{padding:9px;font-size:14px}.chooser,.coursepanel,.artifact,#capstones{scroll-margin-top:14px}}
+@media print{.coursepanel[hidden]{display:block}.chooser{display:none}}
