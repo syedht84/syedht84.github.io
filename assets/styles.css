@@ -35,3 +35,27 @@ main{min-height:66vh}.demo:focus-within{outline:2px solid var(--accent);outline-
 #capstones>h3{font-size:1.3rem;margin:32px 0 16px}
 @media(max-width:760px){.chooser{display:grid;grid-template-columns:1fr 1fr}.chooser a{padding:9px;font-size:14px}.chooser,.coursepanel,.artifact,#capstones{scroll-margin-top:14px}}
 @media print{.coursepanel[hidden]{display:block}.chooser{display:none}}
+.hero{padding:40px 24px}
+.hero h2{font-size:20px}
+.hero-note p{font-size:24px;margin:0 0 5px}
+.hero-note small{font-size:17px}
+.section{padding:32px 0}
+.page-title{margin-bottom:18px}
+.quick,.resources{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}
+.quick{margin:18px 0;font-weight:650;font-size:15px}
+.resources{justify-content:space-between;background:var(--soft);padding:16px 20px;border-radius:9px}
+.resources .quick,.resources .tag{margin:0}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.picks a{background:white;color:var(--navy);border-radius:8px;border:1px solid var(--line);border-top:4px solid var(--accent);padding:20px;font-size:19px;font-weight:650;text-decoration:none}
+.picks a:hover{background:var(--soft);text-decoration:underline}
+details.more,main details{font-size:16px;margin:12px 0 0;min-width:0}
+main details>summary{padding:10px 0;cursor:pointer;font-weight:650;color:var(--accent);line-height:1.45}
+main details[open]>summary{margin-bottom:12px}
+.more+.more{border-top:1px solid var(--line)}
+.count{display:inline-block;min-width:28px;background:var(--soft);border-radius:20px;padding:1px 7px;text-align:center;margin-left:8px;font-size:14px}
+.course-group{padding:4px 18px;margin:10px 0}
+.course-group details{margin:0}
+.inline{margin-left:14px;white-space:nowrap}
+.artifact{margin-top:16px}
+#capstones .more>summary{font-size:18px}
+@media(max-width:760px){.picks{grid-template-columns:1fr}.navlinks{gap:9px 14px}.resources .quick{gap:8px}.hero{padding:28px 18px}.quick{gap:10px 14px}.inline{display:block;margin:10px 0}.section{padding:24px 0}.course-group{padding:5px 12px}.resources{padding:14px}.brand{white-space:normal}}
