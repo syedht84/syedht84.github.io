@@ -59,3 +59,33 @@ main details[open]>summary{margin-bottom:12px}
 .artifact{margin-top:16px}
 #capstones .more>summary{font-size:18px}
 @media(max-width:760px){.picks{grid-template-columns:1fr}.navlinks{gap:9px 14px}.resources .quick{gap:8px}.hero{padding:28px 18px}.quick{gap:10px 14px}.inline{display:block;margin:10px 0}.section{padding:24px 0}.course-group{padding:5px 12px}.resources{padding:14px}.brand{white-space:normal}}
+
+#home .home-contact{margin-top:18px;font-style:normal;font-size:1rem;line-height:1.7;color:#d8ece8}
+#home .home-contact a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere;margin-left:.35em}
+
+.university-block{background:#fff;border:1px solid var(--line);border-top:4px solid #176d68;border-radius:9px;padding:clamp(14px,3vw,26px);margin:20px 0}
+.university-block>h2{font-size:clamp(1.45rem,3vw,1.9rem);margin:0;color:var(--navy)}
+.university-block>.course-group{box-shadow:none;background:#f8fafb}
+.university-block>.course-group:last-child{margin-bottom:0}
+
+.course-row>.coursepanel{width:100%;min-width:0;overflow-wrap:anywhere}
+.activity-links{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:15px}
+.activity-links a[aria-expanded=true]{font-weight:700}
+.coursepanel .artifact[hidden]{display:none}
+.coursepanel .artifact pre{overflow:auto;max-width:100%}
+
+.cv-pages{max-width:960px;margin:16px auto}
+.cv-pages section{position:relative;margin-bottom:16px;background:white;box-shadow:0 1px 5px #142d4026}
+.cv-pages img{display:block;width:100%;height:auto}
+.cv-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media print{.top:has(+ .cv-pages){display:none}.cv-pages,.cv-pages section{margin:0;box-shadow:none}.cv-pages section{break-after:page}.cv-pages section:last-child{break-after:auto}}
+
+.university-block .institution-logo{width:min(100%,270px);overflow:hidden;display:flex;align-items:center;aspect-ratio:3.6}
+.institution-logo img{display:block;width:100%;height:auto;flex:none}
+#uf.institution-logo{width:min(100%,255px)}
+.coursepanel .artifact{overflow-wrap:anywhere}
+
+#edtech{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:clamp(18px,3vw,36px)}
+#edtech .qalum-logo{display:block;width:100%;height:auto;border-radius:7px}
+#edtech .qalum-press{border-top:1px solid var(--line);padding-top:14px;margin:18px 0 0}
+@media(max-width:760px){#edtech{grid-template-columns:1fr}#edtech .qalum-logo{max-width:400px;margin:auto}}
